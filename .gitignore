@@ -1,0 +1,5 @@
+# local ignores - oliver-j-howard
+target/
+*.swp
+tmp/
+dist/
